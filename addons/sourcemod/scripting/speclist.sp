@@ -25,7 +25,7 @@ public Plugin myinfo =
 {
 	name = "Spectator List",
 	author = "GoD-Tony, Ayrton09",
-	description = "View who is spectating you in CS:S",
+	description = "View who is spectating you",
 	version = PLUGIN_VERSION,
 	url = "https://github.com/Ayrton09/spectator-list"
 };

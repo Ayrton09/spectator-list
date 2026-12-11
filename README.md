@@ -3,7 +3,7 @@
 [![Release](https://img.shields.io/github/v/release/Ayrton09/spectator-list?label=release&color=blue)](https://github.com/Ayrton09/spectator-list/releases/latest)
 [![Compile](https://github.com/Ayrton09/spectator-list/actions/workflows/compile.yml/badge.svg)](https://github.com/Ayrton09/spectator-list/actions/workflows/compile.yml)
 ![SourceMod](https://img.shields.io/badge/SourceMod-1.12%2B-orange)
-![Game](https://img.shields.io/badge/game-CS%3AS-orange)
+![Game](https://img.shields.io/badge/game-any%20Source%20game-orange)
 [![License](https://img.shields.io/badge/license-GPLv3-blue)](LICENSE)
 
 Shows who is spectating you. Alive players see the list of people watching them, and dead players or spectators see who else is watching the same player. Based on the original Spectator List by GoD-Tony.
@@ -26,12 +26,12 @@ Shows who is spectating you. Alive players see the list of people watching them,
 ## Requirements
 
 - SourceMod 1.12 or newer, with the `clientprefs` extension that comes with SourceMod.
-- Counter-Strike: Source.
+- Any Source game. Not tested on CS:GO and DoD:S, but it should work the same there. See [Other games](#other-games).
 
 ## Installation
 
 1. Download `speclist-X.Y.Z.zip` from the [latest release](https://github.com/Ayrton09/spectator-list/releases/latest).
-2. Extract it into the game folder (for Counter-Strike: Source, `cstrike/`).
+2. Extract it into the game folder (for example `cstrike/`, `csgo/`, `tf/` or `dod/`).
 3. Restart the server or change the map.
 
 Installed files:
@@ -99,7 +99,9 @@ The list fits about 250 bytes, so long lists stop at the last name that fits who
 
 ## Other games
 
-The list is drawn with the `KeyHintText` user message. On a game that does not have it, the plugin falls back to the hint text at the bottom center of the screen. Only Counter-Strike: Source is tested.
+The plugin works on any Source game. The list is drawn with the `KeyHintText` user message, in the box on the right side of the screen. On a game that does not have that message, the plugin falls back to the hint text at the bottom center of the screen instead of logging errors.
+
+CS:GO and DoD:S are not tested, but the plugin should work the same there.
 
 ## Building
 
