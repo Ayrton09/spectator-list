@@ -1,0 +1,129 @@
+"Phrases"
+{
+	"Spectating"
+	{
+		"#format"	"{1:s}"
+		"en"		"Spectating {1}:"
+		"es"		"Mirando a {1}:"
+		"pt"		"Assistindo {1}:"
+		"ru"		"Наблюдают за {1}:"
+		"de"		"Zuschauer bei {1}:"
+		"fr"		"Spectateurs de {1} :"
+		"it"		"Spettatori di {1}:"
+		"pl"		"Obserwują {1}:"
+		"tr"		"{1} izleniyor:"
+		"chi"		"正在观看 {1}："
+	}
+
+	"In-game only"
+	{
+		"en"		"This command can only be used in-game."
+		"es"		"Este comando solo se puede usar dentro del juego."
+		"pt"		"Este comando só pode ser usado dentro do jogo."
+		"ru"		"Эту команду можно использовать только в игре."
+		"de"		"Dieser Befehl kann nur im Spiel verwendet werden."
+		"fr"		"Cette commande ne peut être utilisée qu'en jeu."
+		"it"		"Questo comando può essere usato solo in gioco."
+		"pl"		"Tej komendy można użyć tylko w grze."
+		"tr"		"Bu komut sadece oyun içinde kullanılabilir."
+		"chi"		"此命令只能在游戏中使用。"
+	}
+
+	"No access"
+	{
+		"en"		"You do not have access to this command."
+		"es"		"No tienes acceso a este comando."
+		"pt"		"Você não tem acesso a este comando."
+		"ru"		"У вас нет доступа к этой команде."
+		"de"		"Du hast keinen Zugriff auf diesen Befehl."
+		"fr"		"Vous n'avez pas accès à cette commande."
+		"it"		"Non hai accesso a questo comando."
+		"pl"		"Nie masz dostępu do tej komendy."
+		"tr"		"Bu komuta erişimin yok."
+		"chi"		"你没有权限使用此命令。"
+	}
+
+	"Disabled on server"
+	{
+		"en"		"The spectator list is disabled on this server."
+		"es"		"La lista de espectadores está desactivada en este servidor."
+		"pt"		"A lista de espectadores está desativada neste servidor."
+		"ru"		"Список зрителей отключён на этом сервере."
+		"de"		"Die Zuschauerliste ist auf diesem Server deaktiviert."
+		"fr"		"La liste des spectateurs est désactivée sur ce serveur."
+		"it"		"La lista spettatori è disattivata su questo server."
+		"pl"		"Lista obserwujących jest wyłączona na tym serwerze."
+		"tr"		"İzleyici listesi bu sunucuda devre dışı."
+		"chi"		"此服务器已禁用观战列表。"
+	}
+
+	"List enabled"
+	{
+		"en"		"Spectator list enabled."
+		"es"		"Lista de espectadores activada."
+		"pt"		"Lista de espectadores ativada."
+		"ru"		"Список зрителей включён."
+		"de"		"Zuschauerliste aktiviert."
+		"fr"		"Liste des spectateurs activée."
+		"it"		"Lista spettatori attivata."
+		"pl"		"Lista obserwujących włączona."
+		"tr"		"İzleyici listesi açıldı."
+		"chi"		"观战列表已开启。"
+	}
+
+	"List disabled"
+	{
+		"en"		"Spectator list disabled."
+		"es"		"Lista de espectadores desactivada."
+		"pt"		"Lista de espectadores desativada."
+		"ru"		"Список зрителей выключен."
+		"de"		"Zuschauerliste deaktiviert."
+		"fr"		"Liste des spectateurs désactivée."
+		"it"		"Lista spettatori disattivata."
+		"pl"		"Lista obserwujących wyłączona."
+		"tr"		"İzleyici listesi kapatıldı."
+		"chi"		"观战列表已关闭。"
+	}
+
+	"Menu item"
+	{
+		"en"		"Spectator List"
+		"es"		"Lista de espectadores"
+		"pt"		"Lista de espectadores"
+		"ru"		"Список зрителей"
+		"de"		"Zuschauerliste"
+		"fr"		"Liste des spectateurs"
+		"it"		"Lista spettatori"
+		"pl"		"Lista obserwujących"
+		"tr"		"İzleyici listesi"
+		"chi"		"观战列表"
+	}
+
+	"On"
+	{
+		"en"		"On"
+		"es"		"Activada"
+		"pt"		"Ativada"
+		"ru"		"Вкл"
+		"de"		"An"
+		"fr"		"Activée"
+		"it"		"Attiva"
+		"pl"		"Wł."
+		"tr"		"Açık"
+		"chi"		"开"
+	}
+
+	"Off"
+	{
+		"en"		"Off"
+		"es"		"Desactivada"
+		"pt"		"Desativada"
+		"ru"		"Выкл"
+		"de"		"Aus"
+		"fr"		"Désactivée"
+		"it"		"Disattiva"
+		"pl"		"Wył."
+		"tr"		"Kapalı"
+		"chi"		"关"
+	}
+}
